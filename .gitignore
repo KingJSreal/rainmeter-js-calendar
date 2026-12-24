@@ -10,8 +10,8 @@
 # 다운로드한 일정 및 로컬 캐시
 js-calendar/DownloadFile/
 js-calendar/@Resources/Cache/*
-!js-calendar/@Resources/Cache/_keep.txt
+!js-calendar/@Resources/Cache/.gitkeep
 
 # 설정 내보내기 결과
 js-calendar/@Resources/Export/*
-!js-calendar/@Resources/Export/_keep.txt
+!js-calendar/@Resources/Export/.gitkeep
