@@ -1,0 +1,17 @@
+# Codex 프로젝트 지침 및 메모리
+/AGENTS.md
+/.codex/
+/.codex_projects/
+/.agents/
+
+# 개인 설정 및 ICS 링크
+/js-calendar/@Resources/Settings.inc
+
+# 다운로드한 일정 및 로컬 캐시
+js-calendar/DownloadFile/
+js-calendar/@Resources/Cache/*
+!js-calendar/@Resources/Cache/_keep.txt
+
+# 설정 내보내기 결과
+js-calendar/@Resources/Export/*
+!js-calendar/@Resources/Export/_keep.txt
